@@ -125,7 +125,7 @@ html,body{margin:0;background:
       // fire pixel events
       try{
         if(a.getAttribute('data-of')) fbq('track','ViewContent',{content_name:'onlyfans'});
-        if(a.getAttribute('data-tg')) fbq('track','Lead',{content_name:'telegram'});
+        if(a.getAttribute('data-tg')) fbq('track','ViewContent',{content_name:'telegram'});
       }catch(e){}
       // OnlyFans breaks inside IG/FB webview -> escape to real browser
       if(a.getAttribute('data-of') && isWV){
