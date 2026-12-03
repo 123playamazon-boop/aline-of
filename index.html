@@ -22,6 +22,8 @@ s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1489808093083534');          /* <-- troca aqui */
 fbq('track', 'PageView');
+/* Lead = real landing from the ad. 1.2s dwell / first scroll / first tap filters instant-bounce & bots. Primary ADV-LEAD signal. */
+(function(){var L=!1;function f(){if(L)return;L=!0;try{fbq('track','Lead',{content_name:'aline_presell_landing'})}catch(e){}}setTimeout(f,1200);addEventListener('scroll',f,{once:!0,passive:!0});addEventListener('pointerdown',f,{once:!0})})();
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1489808093083534&ev=PageView&noscript=1"/></noscript>
@@ -195,8 +197,8 @@ src="https://www.facebook.com/tr?id=1489808093083534&ev=PageView&noscript=1"/></
 
   <div class="vids-h">🎥 straight from my phone — no edits</div>
   <div class="reels">
-    <a class="reel" href="/bio.html" onclick="try{fbq('track','Lead')}catch(e){}"><video src="https://vezclub.com/aline-reels/r1.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rb"><span class="d"></span>LIVE</span><span class="mute">🔇 tap</span></a>
-    <a class="reel" href="/bio.html" onclick="try{fbq('track','Lead')}catch(e){}"><video src="https://vezclub.com/aline-reels/r2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rb"><span class="d"></span>LIVE</span><span class="mute">🔇 tap</span></a>
+    <a class="reel" href="/bio.html" onclick="try{fbq('track','ViewContent')}catch(e){}"><video src="https://vezclub.com/aline-reels/r1.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rb"><span class="d"></span>LIVE</span><span class="mute">🔇 tap</span></a>
+    <a class="reel" href="/bio.html" onclick="try{fbq('track','ViewContent')}catch(e){}"><video src="https://vezclub.com/aline-reels/r2.mp4" autoplay muted loop playsinline preload="metadata"></video><span class="rb"><span class="d"></span>LIVE</span><span class="mute">🔇 tap</span></a>
   </div>
 
   <div class="vids-h">🔥 preview: videos &amp; photos — 🔒 tap to unlock</div>
@@ -264,7 +266,7 @@ src="https://www.facebook.com/tr?id=1489808093083534&ev=PageView&noscript=1"/></
   </div>
 
   <a class="cta" href="/bio.html" target="_blank" rel="noopener"
-     onclick="if(window.fbq){fbq('track','Lead',{content_name:'aline_of_free7'})}">
+     onclick="if(window.fbq){fbq('track','ViewContent',{content_name:'aline_of_free7'})}">
     Meet my dirty little secret — live, free →
     <small>the side nobody knows · OnlyFans</small>
   </a>
@@ -275,7 +277,7 @@ src="https://www.facebook.com/tr?id=1489808093083534&ev=PageView&noscript=1"/></
 
 <div class="sticky">
   <a class="cta" href="/bio.html" target="_blank" rel="noopener"
-     onclick="if(window.fbq){fbq('track','Lead',{content_name:'aline_of_free7_sticky'})}">
+     onclick="if(window.fbq){fbq('track','ViewContent',{content_name:'aline_of_free7_sticky'})}">
     🔴 the good girl's gone after dark — free, live →
   </a>
 </div>
